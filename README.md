@@ -1,10 +1,10 @@
 # Hossein Khorsandmoghadam
 
-AI Instructor | Applied Machine Learning | AI Engineering**
+AI Instructor | Applied Machine Learning | AI Engineering
 
 Materials Engineering Student at Iran University of Science and Technology (IUST)
 
-#About Me
+##About Me
 
 I work at the intersection of artificial intelligence, software engineering, and materials science.
 
